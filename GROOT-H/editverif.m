@@ -15,7 +15,7 @@ identexpsigimp='OPER';                                                  % full f
 identexpcolors=[0 0 255;0 152 0;]/255;;                % colors associated with each experiment - do NOT use black since the best track is black by default
                                                                              % EX1: For 2 experiments, recommended colors:  green(included)=[0 152 0] red(denied)=[208 0 0]
                                                                              % EX2: For more than 2 experiments, remember, "green" implies yes and "red" implies no
-stormsdone=dir([identgroot,'/E2']);                                    % short name of
+
 
 % Case Study: also make identgraphicsbycycle=1, identgraphicsconv=1 or identgaphicssat=1 if testing obs impact, and identcompositeonly=0
 identcase=0;								% run graphics for just 1 storm | yes (1) no (0)
@@ -86,7 +86,7 @@ if identns==1
 end
 identexpshort=identexp;                                         
 identexpsigimpshort=identexpsigimp;
-stormsdone={stormsdone.name};
+stormsdone=dir([identgroot,identexp{1}]);stormsdone={stormsdone.name};
 stormsdone=stormsdone(3:end);%testtmp=stormsdone{1};if isnan(str2double(tmptest(1)))==0; for stmdn=1:size(stormsdone,2);identtmp1=stormsdone{stmdn};identtmp2=yearsdone(stmdn,:);identtmp3=identtmp1(3:4);if strcmp(identtmp3,'AL')==1;identtmp4='l';elseif strcmp(identtmp3,'EP')==1;identtmp4='e';elseif strcmp(identtmp3,'WP')==1;identtmp4='w';elseif strcmp(identtmp3,'CP')==1;identtmp4='c';end;addpath(['scripts']);identbdecks=['bdeck/'];filename = [identbdecks,'b',lower(identtmp1(3:4)),identtmp1(1:2),yearsdone(stmdn,:),'.dat'];if isfile(filename)==1; [identhemi,DATEall,BASINall,NAMEall,CATall,LATall,POall,SE50all,LONall,PRESSall,SE64all,NE34all,RAD34all,SPEEDall,NE50all,RAD50all,SW34all,NE64all,RAD64all,SW50all,NW34all,RMWall,SW64all,NW50all,ROall,NW64all,SE34all,FHRall]=atcf(filename,1);identn=unique(NAMEall,'rows','stable');identn=identn(end,:);identn=identn(isletter(identn));ident=[identtmp1(3:4),identtmp1(1:2),identtmp2];identn=[identn,identtmp2(3:4)];identhwrf=[lower(identn(1:end-2)),lower(identtmp1(1:2)),lower(identtmp4)];if strcmp(identtmp1(1),'9')==1; identn=[identn(1:6) upper(identtmp1),identtmp2(3:4)];end;stormsdone{stmdn}=identhwrf;end;end;end;clear testtmp;
 parent_dir = identgroot; subdirs = dir(parent_dir);largest_values = [];for i = 1:size(subdirs,1)-2;if subdirs(i).isdir && ~ismember(subdirs(i).name,{'.', '..'});subdir_path = fullfile(parent_dir, subdirs(i).name);files = dir(fullfile(subdir_path, '*')); for j = 3:size(files,1);file_path = fullfile(subdir_path, files(j).name);fid = fopen(file_path, 'rt');if fid == -1;warning('Could not open file: %s', file_path);continue;end;lines = textscan(fid, '%s', 'Delimiter', '\n');fclose(fid);last_line = lines{1}{end}; columns = str2double(strsplit(last_line));extracted_values = columns(6);largest_values = [largest_values, (extracted_values)]; end;end;end;identmodelfhr=max(largest_values);
 identserialcorr=.5;identlagcorr=5;                              % variance cutoff for serial correlation factor (e.g., for 50% variance, identserialcorr=.5) | maximum number of cycles for the separation time (e.g., for 24-h serial correlation that means a separation time of 30-h, or 5 6-h cycles, so identlagcorr=5)
