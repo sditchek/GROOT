@@ -1,12 +1,12 @@
 #!/bin/ksh
 #SBATCH -t 02:00:00         # XXXX: Time Limit | generally sufficient; may need to increase it
-#SBATCH -A aoml-hafs1      # XXXX: Account |  Use your project account
-#SBATCH -q batch	    # XXXX: quality of service
-#SBATCH -p hera	    # XXXX: Partition | keep it hera
-#SBATCH --ntasks=1	    # XXXX: maximum of 1 task / node
+#SBATCH -A aoml-hafs1       # XXXX: Account |  Use your project account
+#SBATCH -q batch	  	    # XXXX: quality of service
+#SBATCH -p hera	    		# XXXX: Partition | keep it hera
+#SBATCH --ntasks=1	 		# XXXX: maximum of 1 task / node
 #SBATCH --mail-type=fail    # XXXX: Email Type | NONE, BEGIN, END, FAIL, REQUEUE, ALL
 #SBATCH --mail-user=sarah.d.ditchek@noaa.gov # XXXX: Email | Use your email
-#SBATCH -J VERIF	    # XXXX: Job Name | change to whatever you'd like
+#SBATCH -J VERIF	    	# XXXX: Job Name | change to whatever you'd like
 
 ##########################
 # START OF USER SETTINGS #
@@ -19,33 +19,33 @@
 # Set Folders
 homepath=/scratch4/AOML/aoml-hafs1/${USER}/                              # directory path above the GROOT/ (typically your home directory)
 noscrubpath=/scratch4/AOML/aoml-hafs1/${USER}/noscrub/hafstrak/          # path to your atcf or adeck files
-scrubpath=/scratch4/AOML/aoml-hafs1/${USER}/scrub/ 	 	  	 # path to your scrub directory where you grabbed files down from the retrieval script (if you are not running the assim obs capabilty, you can set this to $noscrubpath)
+scrubpath=/scratch4/AOML/aoml-hafs1/${USER}/scrub/ 	 	  	             # path to your scrub directory where you grabbed files down from the retrieval script (if you are not running the assim obs capabilty, you can set this to $noscrubpath)
 
 # What type of tracker files are you using?
 usingadecks=0                                           # are you using ADECKS? if so, GROOT has an additional preprocessing step | (1) yes (0) no
-numatcf=0						# if using ATCF files, do they start with a number (numatcf=1) or the TC name (numatcf=0)? if using ADECKS, this value won't matter
+numatcf=0					                    	    # if using ATCF files, do they start with a number (numatcf=1) or the TC name (numatcf=0)? if using ADECKS, this value won't matter
 
 # If your tracker files are ADECKS...
 startdate1="2020-07-20 00"                              # first date in your sample in format "YYYY-MM-DD HH"
 enddate1="2023-10-30 00"                                # last date in your sample in format "YYYY-MM-DD HH"
-cycling="6"               				# frequency of cycling in your model (often "6" for 6 h)
+cycling="6"               				                # frequency of cycling in your model (often "6" for 6 h)
 
 # Set Experiments
-set -A expfold BERYL-OPER LESLIE-OPER ERNESTO-OPER KIRK-OPER MILTON-OPER  BERYL-OPER-2E ERNESTO-OPER-2E LESLIE-OPER-2E KIRK-OPER-2E MILTON-OPER-2E #TAMMY-CONTROL ERNESTO-CONTROL FRANCINE-CONTROL HELENE-CONTROL MILTON-CONTROL MELISSA-CONTROL MELISSA-UASDF2 TAMMY-UASDF ERNESTO-UASDF FRANCINE-UASDF HELENE-UASDF MILTON-UASDF MELISSA-UASOPT TAMMY-UASOPT ERNESTO-UASOPT FRANCINE-UASOPT HELENE-UASOPT MILTON-UASOPT # names of the folders in scrub and noscrub that you want to include in the graphics # e.g.: STORM1EXPERIMENT1 STORM2EXPERIMENT1 STORM1EXPERIMENT2 STORM2EXPERIMENT2
-set -A expnew OPER OPER OPER OPER OPER E2 E2 E2 E2 E2 #CONTROL CONTROL CONTROL CONTROL CONTROL CONTROL UAS-DF UAS-DF UAS-DF UAS-DF UAS-DF UAS-DF UAS-OPT UAS-OPT UAS-OPT UAS-OPT UAS-OPT UAS-OPT # names of exps (these will be the names on the graphics) # e.g.: EXPERIMENT1 EXPERIMENT1 EXPERIMENT2 EXPERIMENT2
-numfold=10                                              # number of entries in expnew
-set -A expyears 2024 				        # years the experiments cover (e.g., 2022 2023)
-numyears=1						# number of years
-hafsmodel=1						# did you run with HAFS (hafsmodel=1) or HWRF (hafsmodel=0)
-obstype=uv  					        # one of the observation type you're testing, if any, and want graphics for (if you're not testing an observation type, leave it as is). if you have more than one observation type you're testing, that's okay! Just include one of them here - GROOT will create blank files for cycles without data, if needed.
+set -A expfold BERYL-OPER LESLIE-OPER ERNESTO-OPER KIRK-OPER MILTON-OPER  BERYL-OPER-2E ERNESTO-OPER-2E LESLIE-OPER-2E KIRK-OPER-2E MILTON-OPER-2E # names of the folders in scrub and noscrub that you want to include in the graphics # e.g.: STORM1EXPERIMENT1 STORM2EXPERIMENT1 STORM1EXPERIMENT2 STORM2EXPERIMENT2
+set -A expnew OPER OPER OPER OPER OPER E2 E2 E2 E2 E2 # names of exps (these will be the names on the graphics) # e.g.: EXPERIMENT1 EXPERIMENT1 EXPERIMENT2 EXPERIMENT2
+numfold=10                                            # number of entries in expnew
+set -A expyears 2024 				                  # years the experiments cover (e.g., 2022 2023)
+numyears=1										      # number of years
+hafsmodel=1											  # did you run with HAFS (hafsmodel=1) or HWRF (hafsmodel=0)
+obstype=uv  					       				  # one of the observation type you're testing, if any, and want graphics for (if you're not testing an observation type, leave it as is). if you have more than one observation type you're testing, that's okay! Just include one of them here - GROOT will create blank files for cycles without data, if needed.
 
 # Account Information
-acntold=aoml-hafs1  						# account currently listed in SBATCH above
-acntnew=aoml-hafs1                      			# account you want listed in SBATCH above
-hpcold=hera                              	                # hpc partition currently listed in SBATCH above
-hpcnew=hera                                             	# hpc partition you want listed in SBATCH above
-emlold=sarah.d.ditchek@noaa.gov        				# email address currently listed in SBATCH above
-emlnew=sarah.d.ditchek@noaa.gov         			# email address you want listed in SBATCH above
+acntold=aoml-hafs1  					 						# account currently listed in SBATCH above
+acntnew=aoml-hafs1                      						# account you want listed in SBATCH above
+hpcold=hera                              	       				# hpc partition currently listed in SBATCH above
+hpcnew=hera                                        				# hpc partition you want listed in SBATCH above
+emlold=sarah.d.ditchek@noaa.gov        							# email address currently listed in SBATCH above
+emlnew=sarah.d.ditchek@noaa.gov         						# email address you want listed in SBATCH above
 vitalspath=/scratch3/HFIP/hwrfv3/noscrub/input/SYNDAT-PLUS/     # path to the machine's TC vitals file
 
 ##########################################
