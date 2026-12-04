@@ -19444,7 +19444,7 @@ for graphics=1
 											tmpnm=identinittimesunique(~isnan(BT_cat1)==1,:);
 										elseif strat==2
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_drops==1,:,:);
@@ -19452,7 +19452,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_drops'==1 & ~isnan(BT_cat1)==1,:);
 										elseif strat==3
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_target';BT_target';BT_target';BT_target']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_target==1,:,:);
@@ -19460,7 +19460,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_target'==1 & ~isnan(BT_cat1)==1,:);
 										elseif strat==4 % TD
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]<34./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'TD')==1 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1<34./1.94384 & strcmp(BT_cat0,'TD')==1,:,:);
@@ -19468,7 +19468,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1<34./1.94384 & strcmp(BT_cat0,'TD')==1,:);
 										elseif strat==5 % TS
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=34./1.94384 & [BT_cat1;BT_cat1;BT_cat1;BT_cat1]<64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'TS')==1 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1>=34./1.94384 & BT_cat1<64./1.94384 & strcmp(BT_cat0,'TS')==1,:,:);
@@ -19476,7 +19476,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=34./1.94384 & BT_cat1<64./1.94384 & strcmp(BT_cat0,'TS')==1,:);
 										elseif strat==6 % H12
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & [BT_cat1;BT_cat1;BT_cat1;BT_cat1]<96./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & BT_cat1<96./1.94384 & strcmp(BT_cat0,'HU')==1,:,:);
@@ -19484,7 +19484,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & BT_cat1<96./1.94384 & strcmp(BT_cat0,'HU')==1,:);
 										elseif strat==7 % H345
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=96./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1>=96./1.94384 & strcmp(BT_cat0,'HU')==1,:,:);
@@ -19492,7 +19492,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=96./1.94384 & strcmp(BT_cat0,'HU')==1,:);
 										elseif strat==8 % N30
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_lat1;BT_lat1;BT_lat1;BT_lat1]>=30,:,:);
 											else
 												tmp_exp=tmp_exp(BT_lat1>=30,:,:);
@@ -19500,7 +19500,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_lat1>=30,:);
 										elseif strat==9 % S30
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_lat1;BT_lat1;BT_lat1;BT_lat1]<30,:,:);
 											else
 												tmp_exp=tmp_exp(BT_lat1<30,:,:);
@@ -19508,7 +19508,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_lat1<30,:);                                                    
 										elseif strat==10 % RI
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=15./1.94384 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_intch1>=15./1.94384 ,:,:);
@@ -19516,7 +19516,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_intch1>=15./1.94384 ,:);
 										elseif strat==11 % IN
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<15./1.94384 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 ,:,:);
@@ -19524,7 +19524,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 ,:);
 										elseif strat==12 % SS
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=5./1.94384 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 ,:,:);
@@ -19532,7 +19532,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 ,:);
 										elseif strat==13 % W
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]>-15./1.94384 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 ,:,:);
@@ -19540,7 +19540,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 ,:);
 										elseif strat==14 % RW
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=-15./1.94384 ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_intch1<=-15./1.94384 ,:,:);
@@ -19548,7 +19548,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_intch1<=-15./1.94384 ,:);													
 										elseif strat==15 %% TD strat obs only
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]<34./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'TD')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1<34./1.94384 & strcmp(BT_cat0,'TD')==1 & BT_drops'==1,:,:);
@@ -19556,7 +19556,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1<34./1.94384 & strcmp(BT_cat0,'TD')==1 & BT_drops'==1,:);
 										elseif strat==16 % TS
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=34./1.94384 & [BT_cat1;BT_cat1;BT_cat1;BT_cat1]<64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'TS')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1>=34./1.94384 & BT_cat1<64./1.94384 & strcmp(BT_cat0,'TS')==1 & BT_drops'==1,:,:);
@@ -19564,7 +19564,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=34./1.94384 & BT_cat1<64./1.94384 & strcmp(BT_cat0,'TS')==1 & BT_drops'==1,:);
 										elseif strat==17 % H12
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & [BT_cat1;BT_cat1;BT_cat1;BT_cat1]<96./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & BT_cat1<96./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==1,:,:);
@@ -19572,7 +19572,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & BT_cat1<96./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==1,:);
 										elseif strat==18 % H345
 											clear tmpyrb
-										   if plt>=21 && plt<=23
+										   if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=96./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 										   else
 												tmp_exp=tmp_exp(BT_cat1>=96./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==1,:,:);
@@ -19580,7 +19580,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=96./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==1,:);
 										elseif strat==19 % N30
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_lat1;BT_lat1;BT_lat1;BT_lat1]>=30 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_lat1>=30 & BT_drops'==1,:,:);
@@ -19588,7 +19588,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_lat1>=30 & BT_drops'==1,:);
 										elseif strat==20 % S30
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_lat1;BT_lat1;BT_lat1;BT_lat1]<30 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_lat1<30 & BT_drops'==1,:,:);
@@ -19596,7 +19596,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_lat1<30 & BT_drops'==1,:);                                        
 										elseif strat==21
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_drops==0,:,:);
@@ -19604,7 +19604,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_drops'==0 & ~isnan(BT_cat1)==1,:);
 										elseif strat==22
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_target';BT_target';BT_target';BT_target']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_target==0,:,:);
@@ -19612,7 +19612,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_target'==0 & ~isnan(BT_cat1)==1,:);
 										elseif strat==23 %% TD strat NOOBS only
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]<34./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'TD')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1<34./1.94384 & strcmp(BT_cat0,'TD')==1 & BT_drops'==0,:,:);
@@ -19620,7 +19620,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1<34./1.94384 & strcmp(BT_cat0,'TD')==1 & BT_drops'==0,:);
 										elseif strat==24 % TS
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=34./1.94384 & [BT_cat1;BT_cat1;BT_cat1;BT_cat1]<64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'TS')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1>=34./1.94384 & BT_cat1<64./1.94384 & strcmp(BT_cat0,'TS')==1 & BT_drops'==0,:,:);
@@ -19628,7 +19628,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=34./1.94384 & BT_cat1<64./1.94384 & strcmp(BT_cat0,'TS')==1 & BT_drops'==0,:);
 										elseif strat==25 % H12
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & [BT_cat1;BT_cat1;BT_cat1;BT_cat1]<96./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & BT_cat1<96./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==0,:,:);
@@ -19636,7 +19636,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & BT_cat1<96./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==0,:);
 										elseif strat==26 % H345
 											clear tmpyrb
-										   if plt>=21 && plt<=23
+										   if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=96./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 										   else
 												tmp_exp=tmp_exp(BT_cat1>=96./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==0,:,:);
@@ -19644,7 +19644,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_cat1>=96./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==0,:);
 										elseif strat==27 % N30
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_lat1;BT_lat1;BT_lat1;BT_lat1]>=30 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_lat1>=30 & BT_drops'==0,:,:);
@@ -19652,7 +19652,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_lat1>=30 & BT_drops'==0,:);
 										elseif strat==28 % S30
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_lat1;BT_lat1;BT_lat1;BT_lat1]<30 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_lat1<30 & BT_drops'==0,:,:);
@@ -19660,7 +19660,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_lat1<30 & BT_drops'==0,:);
 										elseif strat==29 % Low Shear
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]<LOWbasin,:,:);
 											else
 												tmp_exp=tmp_exp(BT_shr1<LOWbasin,:,:);
@@ -19668,7 +19668,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_shr1<LOWbasin,:);
 										elseif strat==30 % Moderate Shear
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]>=LOWbasin & [BT_shr1;BT_shr1;BT_shr1;BT_shr1]<=HIGHbasin ,:,:);
 											else
 												tmp_exp=tmp_exp(BT_shr1>=LOWbasin & BT_shr1<=HIGHbasin,:,:);
@@ -19676,7 +19676,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_shr1>=LOWbasin & BT_shr1<=HIGHbasin,:);
 										elseif strat==31 % High Shear
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]>HIGHbasin,:,:);
 											else
 												tmp_exp=tmp_exp(BT_shr1>HIGHbasin,:,:);
@@ -19684,7 +19684,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_shr1>HIGHbasin,:);
 										elseif strat==32 % Low Shear Drops
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]<LOWbasin & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_shr1<LOWbasin & BT_drops'==1,:,:);
@@ -19692,7 +19692,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_shr1<LOWbasin & BT_drops'==1,:);
 										elseif strat==33 % Moderate Shear Drops
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]>=LOWbasin & [BT_shr1;BT_shr1;BT_shr1;BT_shr1]<=HIGHbasin & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_shr1>=LOWbasin & BT_shr1<=HIGHbasin & BT_drops'==1,:,:);
@@ -19700,7 +19700,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_shr1>=LOWbasin & BT_shr1<=HIGHbasin & BT_drops'==1,:);
 										elseif strat==34 % High Shear Drops
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]>HIGHbasin & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);
 											else
 												tmp_exp=tmp_exp(BT_shr1>HIGHbasin & BT_drops'==1,:,:);
@@ -19708,7 +19708,7 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_shr1>HIGHbasin & BT_drops'==1,:);
 										elseif strat==35 % Low Shear No Drops
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]<LOWbasin & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_shr1<LOWbasin & BT_drops'==0,:,:);
@@ -19716,38 +19716,38 @@ for graphics=1
 											tmpnm=identinittimesunique(BT_shr1<LOWbasin & BT_drops'==0,:);
 										elseif strat==36 % Moderate Shear No Drops
 											clear tmpyrb
-											if plt>=21 && plt<=23
+											if plt>=4 && plt<=6
 												tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]>=LOWbasin & [BT_shr1;BT_shr1;BT_shr1;BT_shr1]<=HIGHbasin & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);
 											else
 												tmp_exp=tmp_exp(BT_shr1>=LOWbasin & BT_shr1<=HIGHbasin & BT_drops'==0,:,:);
 											end;tmpnm=identinittimesunique(BT_shr1>=LOWbasin & BT_shr1<=HIGHbasin & BT_drops'==0,:);
-										elseif strat==37;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]>HIGHbasin & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_shr1>HIGHbasin & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_shr1>HIGHbasin & BT_drops'==0,:);	
-										elseif strat==888;clear tmpyrb;numlist=[];for ins=1:size(identnewsub,1);tmpns=identnewsub(ins,:);tmp2=identnewsub_id(ins,:);for ins2=1:size(identinittimesunique,1);tmp3=identn(end-4:end-2);if strcmp(identinittimesunique(ins2,:),tmpns)==1 &&  strcmp(tmp2,tmp3)==1;numlist=[numlist ins2];end;end;end;if plt>=21 && plt<=23;tmp_exp=tmp_exp([numlist;numlist+size(identinittimesunique,1)*1;numlist+size(identinittimesunique,1)*2;numlist+size(identinittimesunique,1)*3],:,:);else;tmp_exp=tmp_exp(numlist,:,:);end;tmpnmbtcat=BT_cat1(numlist); tmpnm=identinittimesunique(numlist,:); tmpnm=tmpnm(~isnan(tmpnmbtcat)==1,:);
-										elseif strat==889;clear tmpyrb;numlist=[];for ins=1:size(identnewsub,1);tmpns=identnewsub(ins,:);tmp2=identnewsub_id(ins,:);for ins2=1:size(identinittimesunique,1);tmp3=identn(end-4:end-2);if strcmp(identinittimesunique(ins2,:),tmpns)==1 &&  strcmp(tmp2,tmp3)==1;numlist=[numlist ins2];end;end;end;numlista=1:size(trkerr_exp(:,1:skip:end,:),1);numlista(numlist)=[];numlist=numlista;if plt>=21 && plt<=23;tmp_exp=tmp_exp([numlist;numlist+size(identinittimesunique,1)*1;numlist+size(identinittimesunique,1)*2;numlist+size(identinittimesunique,1)*3],:,:);else;tmp_exp=tmp_exp(numlist,:,:);end;tmpnmbtcat=BT_cat1(numlist); tmpnm=identinittimesunique(numlist,:); tmpnm=tmpnm(~isnan(tmpnmbtcat)==1,:);
-										elseif strat==890;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_enkf';BT_enkf';BT_enkf';BT_enkf']==1,:,:);else;tmp_exp=tmp_exp(BT_enkf'==1,:,:);end;tmpnm=identinittimesunique(BT_enkf'==1 & ~isnan(BT_cat1)==1,:);
-										elseif strat==891;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_enkf';BT_enkf';BT_enkf';BT_enkf']==0,:,:);else;tmp_exp=tmp_exp(BT_enkf'==0,:,:);end;tmpnm=identinittimesunique(BT_enkf'==0 & ~isnan(BT_cat1)==1,:);
-										elseif strat==892;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_enkf';BT_enkf';BT_enkf';BT_enkf']==1 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_enkf'==1 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_enkf'==1 & BT_drops'==1 & ~isnan(BT_cat1)==1,:);
-										elseif strat==893;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_enkf';BT_enkf';BT_enkf';BT_enkf']==0 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_enkf'==0 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_enkf'==0 & BT_drops'==1 & ~isnan(BT_cat1)==1,:);								
-										elseif strat==894;clear keephfipri;for cycle=1:size(EXP_hfipintch,1);for fhr=1:size(EXP_hfipintch,2);hfiptest=[BT_hfipintch(cycle,fhr).*1.94384 squeeze(EXP_hfipintch(cycle,fhr,:))'.*1.94384];if sum(hfiptest>=29.9999)>0;keephfipri(cycle,fhr)=1;else;keephfipri(cycle,fhr)=0;end;end;end;keephfipri=keephfipri(:,1:skip:end,:);keephfipricycles=sum(keephfipri,2);keephfipri=repmat(keephfipri,1,1,size(identexp,1));clear tmpyrb;if plt>=21 && plt<=23;tmp_exp(~[keephfipri;keephfipri;keephfipri;keephfipri])=NaN;else;tmp_exp(~keephfipri)=NaN;end;tmpnm=identinittimesunique(keephfipricycles>0,:);
-										elseif strat==895;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1>=15./1.94384 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_intch1>=15./1.94384 & BT_drops'==1,:);
-										elseif strat==896;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 & BT_drops'==1,:,:);end;     tmpnm=identinittimesunique(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 & BT_drops'==1,:);
-										elseif strat==897;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 & BT_drops'==1,:);
-										elseif strat==898;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]>-15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 & BT_drops'==1,:,:);end;   tmpnm=identinittimesunique(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 & BT_drops'==1,:);
-										elseif strat==899;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=-15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1<=-15./1.94384 & BT_drops'==1,:,:);end;   tmpnm=identinittimesunique(BT_intch1<=-15./1.94384 & BT_drops'==1,:);
-										elseif strat==900;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1>=15./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1>=15./1.94384 & BT_drops'==0,:);
-										elseif strat==901;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 & BT_drops'==0,:);
-										elseif strat==902;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 & BT_drops'==0,:);
-										elseif strat==903;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]>-15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 & BT_drops'==0,:);
-										elseif strat==904;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=-15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1<=-15./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1<=-15./1.94384 & BT_drops'==0,:);
-										elseif strat==905;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_intch1>5./1.94384 & BT_drops'==1,:);
-										elseif strat==906;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384 & BT_drops'==1,:,:);end;   tmpnm=identinittimesunique(BT_intch1<-5./1.94384 & BT_drops'==1,:);
-										elseif strat==907;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1>5./1.94384 & BT_drops'==0,:);
-										elseif strat==908;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1<-5./1.94384 & BT_drops'==0,:);
-										elseif strat==909;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==1,:);
-										elseif strat==910;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==0,:);
-										elseif strat==920;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384,:,:);end;tmpnm=identinittimesunique(BT_intch1>5./1.94384,:);
-										elseif strat==921;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384,:,:);end;   tmpnm=identinittimesunique(BT_intch1<-5./1.94384,:);
-										elseif strat==922;clear tmpyrb;if plt>=21 && plt<=23;tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1 ,:,:);else;tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1,:,:);end;tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1,:);
+										elseif strat==37;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_shr1;BT_shr1;BT_shr1;BT_shr1]>HIGHbasin & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_shr1>HIGHbasin & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_shr1>HIGHbasin & BT_drops'==0,:);	
+										elseif strat==888;clear tmpyrb;numlist=[];for ins=1:size(identnewsub,1);tmpns=identnewsub(ins,:);tmp2=identnewsub_id(ins,:);for ins2=1:size(identinittimesunique,1);tmp3=identn(end-4:end-2);if strcmp(identinittimesunique(ins2,:),tmpns)==1 &&  strcmp(tmp2,tmp3)==1;numlist=[numlist ins2];end;end;end;if plt>=4 && plt<=6;tmp_exp=tmp_exp([numlist;numlist+size(identinittimesunique,1)*1;numlist+size(identinittimesunique,1)*2;numlist+size(identinittimesunique,1)*3],:,:);else;tmp_exp=tmp_exp(numlist,:,:);end;tmpnmbtcat=BT_cat1(numlist); tmpnm=identinittimesunique(numlist,:); tmpnm=tmpnm(~isnan(tmpnmbtcat)==1,:);
+										elseif strat==889;clear tmpyrb;numlist=[];for ins=1:size(identnewsub,1);tmpns=identnewsub(ins,:);tmp2=identnewsub_id(ins,:);for ins2=1:size(identinittimesunique,1);tmp3=identn(end-4:end-2);if strcmp(identinittimesunique(ins2,:),tmpns)==1 &&  strcmp(tmp2,tmp3)==1;numlist=[numlist ins2];end;end;end;numlista=1:size(trkerr_exp(:,1:skip:end,:),1);numlista(numlist)=[];numlist=numlista;if plt>=4 && plt<=6;tmp_exp=tmp_exp([numlist;numlist+size(identinittimesunique,1)*1;numlist+size(identinittimesunique,1)*2;numlist+size(identinittimesunique,1)*3],:,:);else;tmp_exp=tmp_exp(numlist,:,:);end;tmpnmbtcat=BT_cat1(numlist); tmpnm=identinittimesunique(numlist,:); tmpnm=tmpnm(~isnan(tmpnmbtcat)==1,:);
+										elseif strat==890;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_enkf';BT_enkf';BT_enkf';BT_enkf']==1,:,:);else;tmp_exp=tmp_exp(BT_enkf'==1,:,:);end;tmpnm=identinittimesunique(BT_enkf'==1 & ~isnan(BT_cat1)==1,:);
+										elseif strat==891;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_enkf';BT_enkf';BT_enkf';BT_enkf']==0,:,:);else;tmp_exp=tmp_exp(BT_enkf'==0,:,:);end;tmpnm=identinittimesunique(BT_enkf'==0 & ~isnan(BT_cat1)==1,:);
+										elseif strat==892;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_enkf';BT_enkf';BT_enkf';BT_enkf']==1 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_enkf'==1 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_enkf'==1 & BT_drops'==1 & ~isnan(BT_cat1)==1,:);
+										elseif strat==893;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_enkf';BT_enkf';BT_enkf';BT_enkf']==0 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_enkf'==0 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_enkf'==0 & BT_drops'==1 & ~isnan(BT_cat1)==1,:);								
+										elseif strat==894;clear keephfipri;for cycle=1:size(EXP_hfipintch,1);for fhr=1:size(EXP_hfipintch,2);hfiptest=[BT_hfipintch(cycle,fhr).*1.94384 squeeze(EXP_hfipintch(cycle,fhr,:))'.*1.94384];if sum(hfiptest>=29.9999)>0;keephfipri(cycle,fhr)=1;else;keephfipri(cycle,fhr)=0;end;end;end;keephfipri=keephfipri(:,1:skip:end,:);keephfipricycles=sum(keephfipri,2);keephfipri=repmat(keephfipri,1,1,size(identexp,1));clear tmpyrb;if plt>=4 && plt<=6;tmp_exp(~[keephfipri;keephfipri;keephfipri;keephfipri])=NaN;else;tmp_exp(~keephfipri)=NaN;end;tmpnm=identinittimesunique(keephfipricycles>0,:);
+										elseif strat==895;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1>=15./1.94384 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_intch1>=15./1.94384 & BT_drops'==1,:);
+										elseif strat==896;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 & BT_drops'==1,:,:);end;     tmpnm=identinittimesunique(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 & BT_drops'==1,:);
+										elseif strat==897;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 & BT_drops'==1,:);
+										elseif strat==898;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]>-15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 & BT_drops'==1,:,:);end;   tmpnm=identinittimesunique(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 & BT_drops'==1,:);
+										elseif strat==899;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=-15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1<=-15./1.94384 & BT_drops'==1,:,:);end;   tmpnm=identinittimesunique(BT_intch1<=-15./1.94384 & BT_drops'==1,:);
+										elseif strat==900;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1>=15./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1>=15./1.94384 & BT_drops'==0,:);
+										elseif strat==901;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1>5./1.94384  & BT_intch1<15./1.94384 & BT_drops'==0,:);
+										elseif strat==902;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>=-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1>=-5./1.94384  & BT_intch1<=5./1.94384 & BT_drops'==0,:);
+										elseif strat==903;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384  & [BT_intch1;BT_intch1;BT_intch1;BT_intch1]>-15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1<-5./1.94384  & BT_intch1>-15./1.94384 & BT_drops'==0,:);
+										elseif strat==904;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<=-15./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1<=-15./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1<=-15./1.94384 & BT_drops'==0,:);
+										elseif strat==905;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_intch1>5./1.94384 & BT_drops'==1,:);
+										elseif strat==906;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384 & BT_drops'==1,:,:);end;   tmpnm=identinittimesunique(BT_intch1<-5./1.94384 & BT_drops'==1,:);
+										elseif strat==907;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1>5./1.94384 & BT_drops'==0,:);
+										elseif strat==908;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384 & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_intch1<-5./1.94384 & BT_drops'==0,:);
+										elseif strat==909;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==1,:,:);else;tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==1,:,:);end;tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==1,:);
+										elseif strat==910;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1  & [BT_drops';BT_drops';BT_drops';BT_drops']==0,:,:);else;tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==0,:,:);end;tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1 & BT_drops'==0,:);
+										elseif strat==920;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]>5./1.94384,:,:);else;tmp_exp=tmp_exp(BT_intch1>5./1.94384,:,:);end;tmpnm=identinittimesunique(BT_intch1>5./1.94384,:);
+										elseif strat==921;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_intch1;BT_intch1;BT_intch1;BT_intch1]<-5./1.94384,:,:);else;tmp_exp=tmp_exp(BT_intch1<-5./1.94384,:,:);end;   tmpnm=identinittimesunique(BT_intch1<-5./1.94384,:);
+										elseif strat==922;clear tmpyrb;if plt>=4 && plt<=6;tmp_exp=tmp_exp([BT_cat1;BT_cat1;BT_cat1;BT_cat1]>=64./1.94384 & strcmp([BT_cat0;BT_cat0;BT_cat0;BT_cat0],'HU')==1 ,:,:);else;tmp_exp=tmp_exp(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1,:,:);end;tmpnm=identinittimesunique(BT_cat1>=64./1.94384 & strcmp(BT_cat0,'HU')==1,:);
 										end    																			   
 										
 										
