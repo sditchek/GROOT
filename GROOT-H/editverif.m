@@ -7,7 +7,7 @@ identout=['/scratch4/AOML/aoml-hafs1/Sarah.D.Ditchek/GROOT/GROOT-H/'];  	      %
 identgroot=['/scratch4/AOML/aoml-hafs1/Sarah.D.Ditchek/GROOT/GROOT-H/GROOT-PR/']; % path of GROOT-PR directory (i.e., ${homepath}/GROOT/GROOT-H/GROOT-PR/, where homepath is same as in runverif.ksh) - must include end "/"
 identmaxfhr=126;			               		             	 				  % the maximum forecast lead time you want in your graphics 
 identbasinmodel=0;                                                                % are there multiple storms being tracked at once (e.g., basin-scale HWRF or GFS)? | yes (1) no (0)
-identhwrfmodel=0;identhafsmodel=1;					     					      % did you run HWRF or HAFS? | yes (1) no (0)
+identhwrfmodel=0;identhafsmodel=1;identdasystem='gsi';					     	  % did you run HWRF or HAFS? | yes (1) no (0) | if HAFS, DA system: 'gsi' or 'jedi'
 
 % Choose experiments and colors
 identexp=[{'E2'};{'OPER'}];                		% folder name of all experiments: 1) must match "expnew" in runverif.ksh, 2) first experiment MUST be the one with al the obs assimilated, and 3) last experiment MUST be the BASELINE
