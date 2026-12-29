@@ -38,6 +38,8 @@ identboxhist=0;									% do you want to create boxplots of absolute error for e
 % Conventional Graphics Options
 identconv=0;                                    % conventional observation graphics | yes (1) no (0 - if not retrieved using included retrieval script)
 identgraphicsconv=1;                            % conventional observation graphics for EACH CYCLE | yes (1) no (0 - this saves time)
+identobsdiag=0;          						% obs-space diagnostics (O-B, O-A, QC) for the conventional observations below, saved in VERIFICATION/OBSDIAG/ | yes (1) no (0) | JEDI diags only
+identgraphicsobsdiag=0;  						% obs-space diagnostic graphics for EACH CYCLE | yes (1) no (0 - this saves time)
 identconvid='ASCAT';                            % name of observation for graphic titles | uppercase first letter | will become "Assimilated ____ Observations"
 if identhafsmodel==1							% if identhafsmodel=1, filenames of data desired ensuring it starts with "_" and equals # of identconvobstype
    identconvid_filename=[{'_uv_anl'}];

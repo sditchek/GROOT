@@ -322,6 +322,7 @@ for identremoveinvest=1
                 %% Plot Conventonal Obs %% 
                 %% %%%%%%%%%%%%%%%%%%%% %%
 				run runverif_convsing
+				if exist('identobsdiag','var')==0;identobsdiag=0;end;if identobsdiag==1;obsdiag_tc(identhwrf,identn,identinittimesunique);end % SDD addition: obs-space diagnostics (identobsdiag defaults to 0 for old namelists)
                 %% %%%%%%%%%%%%%%%%%% %%
                 %% Plot Satellite Obs %% 
                 %% %%%%%%%%%%%%%%%%%% %%
@@ -1683,6 +1684,7 @@ for identremoveinvest=1
 			load('compsave2.mat')
 			if size(stormsdone,2)>1
 				run('scripts/runverif_convcomp')
+				if exist('identobsdiag','var')==0;identobsdiag=0;end;if identobsdiag==1;addpath('scripts');obsdiag_comp(stormsdone,yearsdone);end % SDD addition: obs-space diagnostics composites (identobsdiag defaults to 0 for old namelists)
 				run('scripts/runverif_satcomp')		
 			end
 			for compositetcs=1 %% included cycles
